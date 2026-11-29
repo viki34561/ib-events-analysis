@@ -22,6 +22,4 @@ events.json — 100 событий ИБ за 21–25 августа 2023 г., п
   признак синтетического набора данных.
 
 ## Файлы
-analysis.py, events.json, signature_stats.csv,
-signature_distribution.png (основной график), signature_distribution_horizontal.png,
-category_distribution.png
+analysis.py, events.json
